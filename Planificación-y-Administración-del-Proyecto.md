@@ -109,5 +109,7 @@
        * Agregar, actualizar y eliminar el metadata (fecha, director, nombre, duración, entre otros).
        * Búsqueda de video utilizando el metadata.
 
+## Asignación de tareas a cada miembro del equipo:
+
 
 
