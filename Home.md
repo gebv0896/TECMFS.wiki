@@ -2,10 +2,8 @@
 # TECMFS (TEC MEDIA FILE SYSTEM)
 ### Profesor:
 Isaac Ramirez
-### Estudiante - carnet:
+### Estudiante - carné:
 Luis Carlos Mora Fonseca - 2017197955 
-
-Sebastián Alba Vives  -  2017097108
 
 Carlos Leahy Vásquez - 2016082668
 
