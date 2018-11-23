@@ -110,6 +110,6 @@
        * Búsqueda de video utilizando el metadata.
 
 ## Asignación de tareas a cada miembro del equipo:
-
+![imagen](https://user-images.githubusercontent.com/22491018/48929619-1cd25000-eeb0-11e8-9dfe-40814aa59880.png)
 
 
