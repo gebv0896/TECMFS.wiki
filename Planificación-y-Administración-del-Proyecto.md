@@ -58,3 +58,5 @@
 
 ![imagen](https://user-images.githubusercontent.com/22491018/48928997-20fb6f00-eeaa-11e8-823b-d15366cd73de.png)
 
+## Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental:
+
