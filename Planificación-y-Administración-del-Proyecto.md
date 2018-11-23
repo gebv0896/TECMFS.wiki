@@ -60,3 +60,54 @@
 
 ## Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental:
 
+![imagen](https://user-images.githubusercontent.com/22491018/48929133-53599c00-eeab-11e8-9567-be590aa08f16.png)
+
+## Descomposición de cada user story en tareas:
+
+* 1.Como programador quiero crear un sistema de archivos bajo el esquema RAID 5.
+   * Tareas:
+       *  Crear el sistema de archivos con esquema RAID 5.
+* 2.Como programador quiero establecer nodos para almacenar los datos del cliente.
+   * Tareas:
+       *  Almacenar los datos del cliente (bytes o paridad).
+       *  Definir los parámetros de configuración de cada nodo.
+       *  Parámetros: 
+            *  IP/Port: Comunicación con el Controller Node
+            *  Path: Dirección en el file system de la máquina dónde se guardarán los datos.
+       *  Utilizar XML para establecer los parámetros de configuración.
+       *  Definir un tamaño fijo para cada nodo.
+       *  Definir un tamaño fijo de los bloques que conforman cada nodo.
+* 3.Como programador quiero crear un servidor que se encargue de los nodos.
+    * Tareas:
+       * Almacenar los videos en los discos que forman parte del RAID.
+       * Brindar la información almacenada de los videos (metadata).
+* 4.Como programador quiero definir una estructura para el almacenamiento de los datos.
+    * Tareas:
+       * Definir una estructura para el almacenamiento de los datos.
+       * Identificar dónde están almacenados los videos dentro del RAID.
+       * Almacenar metadata de los videos que permita realizar búsquedas posteriores.
+* 5.Como programador quiero gestionar el cálculo de la paridad.
+    * Tareas:
+       * Implementar un control del cálculo de la paridad.
+       * Generar información de paridad.
+       * Utilizar la información para la carga de los videos aún cuando se pierda algún disco del RAID.
+* 6.Como programador quiero almacenar el metadata de los videos.
+    * Tareas
+       * Implementar los métodos de agregar, modificar, leer y eliminar para el metadata de los videos.
+* 7.Como usuario quiero videos por medio de una aplicación.
+    * Tareas:
+       * Implementar un reproductor de videos.
+       * Gestionar la búsqueda de videos para agregarlos al servidor.
+       * Mostrar los controles para reproducir, pausar, adelantar y rebobinar el video.
+* 8.Como usuario quiero reproducir los videos por streaming.
+    * Tareas:
+       * Proveer un mecanismo de streaming cliente servidor.
+* 9.Como usuario quiero configurar el metadata del video.
+    * Tareas:
+       * Utilizar JSON para la configuración de la datos del cliente.
+       * Agregar o eliminar vídeos.
+       * Agregar, actualizar y eliminar el metadata (fecha, director, nombre, duración, entre otros).
+       * Búsqueda de video utilizando el metadata.
+
+
+
