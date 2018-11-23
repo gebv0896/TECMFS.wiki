@@ -41,3 +41,17 @@
    * Frecuencia: Media
    * Criticalidad: Media
 
+## Lista de historias de usuario:
+
+1. Como programador quiero crear un sistema de archivos bajo el esquema RAID 5.
+1. Como programador quiero establecer nodos para almacenar los datos del cliente.
+1. Como programador quiero crear un servidor que se encargue de los nodos.
+1. Como programador quiero gestionar el almacenamiento y lectura de los datos.
+1. Como programador quiero definir una estructura para el almacenamiento de los datos.
+1. Como programador quiero gestionar el cálculo de la paridad.
+1. Como programador quiero almacenar el metadata de los videos.
+1. Como usuario quiero videos por medio de una aplicación.
+1. Como usuario quiero reproducir los videos por streaming.
+1. Como usuario quiero configurar el metadata del video.
+
+
